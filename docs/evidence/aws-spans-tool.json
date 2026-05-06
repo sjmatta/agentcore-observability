@@ -1,0 +1,57 @@
+{
+  "resource": {
+    "attributes": {
+      "deployment.environment.name": "bedrock-agentcore:default",
+      "aws.local.service": "strands_demo_runtime.DEFAULT",
+      "service.name": "strands_demo_runtime.DEFAULT",
+      "cloud.region": "us-east-1",
+      "aws.log.stream.names": "otel-rt-logs",
+      "telemetry.sdk.name": "opentelemetry",
+      "aws.service.type": "gen_ai_agent",
+      "telemetry.sdk.language": "python",
+      "cloud.provider": "aws",
+      "cloud.resource_id": "arn:aws:bedrock-agentcore:us-east-1:111122223333:runtime/strands_demo_runtime-XXXXXXXXX/runtime-endpoint/DEFAULT:DEFAULT",
+      "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/strands_demo_runtime-XXXXXXXXX-DEFAULT",
+      "telemetry.sdk.version": "1.33.1",
+      "cloud.platform": "aws_bedrock_agentcore",
+      "telemetry.auto.version": "0.12.2-aws"
+    }
+  },
+  "scope": {
+    "name": "strands.telemetry.tracer",
+    "version": ""
+  },
+  "traceId": "69fb8ae8632312825ad347e64f110df2",
+  "spanId": "4bd46dbe0b9cc85c",
+  "parentSpanId": "7b6d85a028e0a2be",
+  "flags": 256,
+  "name": "execute_tool reverse_string",
+  "kind": "INTERNAL",
+  "startTimeUnixNano": 1778092777473884665,
+  "endTimeUnixNano": 1778092777474496467,
+  "durationNano": 611802,
+  "attributes": {
+    "llm.input_messages.0.message.tool_calls.0.tool_call.function.name": "reverse_string",
+    "llm.input_messages.0.message.tool_calls.0.tool_call.function.arguments": "{\"text\": \"tx-active-1\"}",
+    "aws.local.service": "strands_demo_runtime.DEFAULT",
+    "graph.node.id": "tool_reverse_string_5464112910913292380",
+    "metadata": "{\"gen_ai.operation.name\": \"execute_tool\", \"gen_ai.system\": \"strands-agents\", \"gen_ai.tool.name\": \"reverse_string\", \"gen_ai.tool.call.id\": \"tooluse_Iy0tP0iIiPAp6xQ3yhML12\", \"gen_ai.tool.description\": \"Return `text` reversed character-by-character.\", \"gen_ai.tool.json_schema\": \"{\\\"properties\\\": {\\\"text\\\": {\\\"description\\\": \\\"Parameter text\\\", \\\"type\\\": \\\"string\\\"}}, \\\"required\\\": [\\\"text\\\"], \\\"type\\\": \\\"object\\\"}\", \"gen_ai.tool.status\": \"success\"}",
+    "llm.input_messages": "[{\"message.role\": \"assistant\", \"message.content\": \"\", \"message.tool_calls\": [{\"tool_call.id\": \"tooluse_Iy0tP0iIiPAp6xQ3yhML12\", \"tool_call.function.name\": \"reverse_string\", \"tool_call.function.arguments\": \"{\\\"text\\\": \\\"tx-active-1\\\"}\"}]}]",
+    "llm.input_messages.0.message.role": "assistant",
+    "tool.parameters": "{\"text\": \"tx-active-1\"}",
+    "gen_ai.event.start_time": "2026-05-06T18:39:37.473911+00:00",
+    "tool.call_id": "tooluse_Iy0tP0iIiPAp6xQ3yhML12",
+    "aws.local.environment": "bedrock-agentcore:default",
+    "input.mime_type": "text/plain",
+    "output.mime_type": "text/plain",
+    "gen_ai.event.end_time": "2026-05-06T18:39:37.474479+00:00",
+    "llm.input_messages.0.message.tool_calls.0.tool_call.id": "tooluse_Iy0tP0iIiPAp6xQ3yhML12",
+    "openinference.span.kind": "TOOL",
+    "PlatformType": "AWS::BedrockAgentCore",
+    "tool.name": "reverse_string",
+    "session.id": "<UUID>"
+  },
+  "status": {
+    "code": "OK"
+  }
+}

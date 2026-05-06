@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# CDK
+cdk.out/
+cdk.context.json
+.cdk.staging/
+
+# AgentCore CLI working state. Contents are user/account-specific:
+#   - .bedrock_agentcore.yaml  carries account ID, runtime hash, role ARNs
+#   - .bedrock_agentcore/      Dockerfile + dockerignore are regenerated on
+#                              every `agentcore configure`
+# Re-running `agentcore configure -e agent.py -n strands_demo_runtime ...`
+# (see README) regenerates both for the cloning user's own account.
+.bedrock_agentcore/
+.bedrock_agentcore.yaml
+
+# Tooling
+.claude/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local env
+.env
+.env.local

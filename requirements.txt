@@ -1,0 +1,13 @@
+strands-agents>=1.19.0
+bedrock-agentcore>=0.1.5
+boto3>=1.40.0
+
+# Observability: AWS Distro for OpenTelemetry handles the global tracer
+# provider + OTLP/X-Ray exporters when launched via `opentelemetry-instrument`.
+# AgentCore Runtime injects the OTEL_* env vars that point spans/logs at
+# the right CloudWatch destinations.
+aws-opentelemetry-distro>=0.10.0
+
+# OpenInference span processor: rewrites Strands' native OTEL spans into
+# OpenInference semantic conventions (gen_ai.* / openinference.* attributes).
+openinference-instrumentation-strands-agents>=0.1.2

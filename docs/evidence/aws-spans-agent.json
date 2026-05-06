@@ -1,0 +1,65 @@
+{
+  "resource": {
+    "attributes": {
+      "deployment.environment.name": "bedrock-agentcore:default",
+      "aws.local.service": "strands_demo_runtime.DEFAULT",
+      "service.name": "strands_demo_runtime.DEFAULT",
+      "cloud.region": "us-east-1",
+      "aws.log.stream.names": "otel-rt-logs",
+      "telemetry.sdk.name": "opentelemetry",
+      "aws.service.type": "gen_ai_agent",
+      "telemetry.sdk.language": "python",
+      "cloud.provider": "aws",
+      "cloud.resource_id": "arn:aws:bedrock-agentcore:us-east-1:111122223333:runtime/strands_demo_runtime-XXXXXXXXX/runtime-endpoint/DEFAULT:DEFAULT",
+      "aws.log.group.names": "/aws/bedrock-agentcore/runtimes/strands_demo_runtime-XXXXXXXXX-DEFAULT",
+      "telemetry.sdk.version": "1.33.1",
+      "cloud.platform": "aws_bedrock_agentcore",
+      "telemetry.auto.version": "0.12.2-aws"
+    }
+  },
+  "scope": {
+    "name": "strands.telemetry.tracer",
+    "version": ""
+  },
+  "traceId": "69fb8ae8632312825ad347e64f110df2",
+  "spanId": "374c2a99cd833229",
+  "parentSpanId": "7964256aaf6cde4b",
+  "flags": 256,
+  "name": "invoke_agent Strands Agents",
+  "kind": "INTERNAL",
+  "startTimeUnixNano": 1778092776349016041,
+  "endTimeUnixNano": 1778092778815982234,
+  "durationNano": 2466966193,
+  "attributes": {
+    "aws.local.service": "strands_demo_runtime.DEFAULT",
+    "graph.node.id": "strands_agent",
+    "metadata": "{\"gen_ai.operation.name\": \"invoke_agent\", \"gen_ai.system\": \"strands-agents\", \"gen_ai.agent.name\": \"Strands Agents\", \"system_prompt\": \"You are a precise text-utility assistant. When the user asks about properties of a string (word count, reversal, etc.), call the appropriate tool exactly once and answer with the tool's result. Otherwise answer briefly and directly.\", \"gen_ai.usage.prompt_tokens\": 36474, \"gen_ai.usage.completion_tokens\": 1132, \"gen_ai.usage.input_tokens\": 36474, \"gen_ai.usage.output_tokens\": 1132, \"gen_ai.usage.total_tokens\": 37606, \"gen_ai.usage.cache_read_input_tokens\": 0, \"gen_ai.usage.cache_write_input_tokens\": 0}",
+    "llm.output_messages.0.message.finish_reason": "end_turn",
+    "llm.input_messages.0.message.role": "user",
+    "llm.token_count.prompt": 36474,
+    "llm.model_name": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "gen_ai.event.start_time": "2026-05-06T18:39:36.349041+00:00",
+    "aws.local.environment": "bedrock-agentcore:default",
+    "output.mime_type": "text/plain",
+    "gen_ai.event.end_time": "2026-05-06T18:39:38.815961+00:00",
+    "gen_ai.request.model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "llm.tools.0.tool.name": "word_count",
+    "openinference.span.kind": "AGENT",
+    "llm.input_messages": "[{\"message.role\": \"user\", \"message.content\": \"Reverse 'tx-active-1'\"}]",
+    "llm.system": "strands-agents",
+    "llm.tools.0.tool.description": "Tool: word_count",
+    "llm.tools.1.tool.name": "reverse_string",
+    "llm.token_count.completion": 1132,
+    "llm.output_messages.0.message.role": "assistant",
+    "llm.token_count.total": 37606,
+    "llm.provider": "strands-agents",
+    "input.mime_type": "text/plain",
+    "llm.tools.1.tool.description": "Tool: reverse_string",
+    "PlatformType": "AWS::BedrockAgentCore",
+    "llm.output_messages": "[{\"message.role\": \"assistant\", \"message.content\": \"The reverse of 'tx-active-1' is **1-evitca-xt**.\\n\", \"message.finish_reason\": \"end_turn\"}]",
+    "session.id": "<UUID>"
+  },
+  "status": {
+    "code": "OK"
+  }
+}

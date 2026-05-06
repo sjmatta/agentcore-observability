@@ -1,0 +1,16 @@
+{
+  "app": "python3 -m infra.app",
+  "watch": {
+    "include": ["**"],
+    "exclude": [
+      "README.md",
+      "cdk*.json",
+      "**/*.pyc",
+      "**/__pycache__",
+      "tests",
+      ".venv",
+      "cdk.out",
+      ".bedrock_agentcore*"
+    ]
+  }
+}

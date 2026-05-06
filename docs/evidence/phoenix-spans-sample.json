@@ -1,0 +1,71 @@
+{
+  "data": [
+    {
+      "id": "U3Bhbjo1NTM=",
+      "name": "GET /ping",
+      "context": {
+        "trace_id": "69fb8ce591f74c5c31915f43b6270fc9",
+        "span_id": "0b52210430fee570"
+      },
+      "span_kind": "CHAIN",
+      "parent_id": null,
+      "start_time": "2026-05-06T18:48:05.175304+00:00",
+      "end_time": "2026-05-06T18:48:05.176126+00:00",
+      "status_code": "UNSET",
+      "status_message": "",
+      "attributes": {
+        "metadata.http.scheme": "http",
+        "metadata.http.host": "127.0.0.1:8080",
+        "metadata.net.host.port": 8080,
+        "metadata.http.flavor": "1.1",
+        "metadata.http.target": "/ping",
+        "metadata.http.url": "http://127.0.0.1:8080/ping",
+        "metadata.http.method": "GET",
+        "metadata.http.server_name": "localhost:8080",
+        "metadata.net.peer.ip": "127.0.0.1",
+        "metadata.net.peer.port": 40858,
+        "metadata.http.route": "/ping",
+        "metadata.http.status_code": 200
+      },
+      "events": []
+    },
+    {
+      "id": "U3Bhbjo1NTI=",
+      "name": "GET /ping http send",
+      "context": {
+        "trace_id": "69fb8ce591f74c5c31915f43b6270fc9",
+        "span_id": "fbc3f6ac91c2dafc"
+      },
+      "span_kind": "CHAIN",
+      "parent_id": "0b52210430fee570",
+      "start_time": "2026-05-06T18:48:05.175998+00:00",
+      "end_time": "2026-05-06T18:48:05.176012+00:00",
+      "status_code": "UNSET",
+      "status_message": "",
+      "attributes": {
+        "metadata.asgi.event.type": "http.response.body"
+      },
+      "events": []
+    },
+    {
+      "id": "U3Bhbjo1NTE=",
+      "name": "GET /ping http send",
+      "context": {
+        "trace_id": "69fb8ce591f74c5c31915f43b6270fc9",
+        "span_id": "d1c418a297db4667"
+      },
+      "span_kind": "CHAIN",
+      "parent_id": "0b52210430fee570",
+      "start_time": "2026-05-06T18:48:05.175741+00:00",
+      "end_time": "2026-05-06T18:48:05.175774+00:00",
+      "status_code": "UNSET",
+      "status_message": "",
+      "attributes": {
+        "metadata.asgi.event.type": "http.response.start",
+        "metadata.http.status_code": 200
+      },
+      "events": []
+    }
+  ],
+  "next_cursor": "U3Bhbjo1NTA="
+}
