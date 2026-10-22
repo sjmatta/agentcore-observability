@@ -1,5 +1,5 @@
 strands-agents>=1.19.0
-bedrock-agentcore>=0.1.5
+bedrock-agentcore>=1.18.1
 boto3>=1.40.0
 
 # Observability: AWS Distro for OpenTelemetry handles the global tracer
